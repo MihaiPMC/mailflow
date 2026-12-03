@@ -5,6 +5,8 @@ MailFlow is an Angular and ASP.NET Core app for coordinating event outreach and 
 - `FrontEnd/` contains the Angular 20 app for events, companies, and interactions.
 - `BackEnd/ApiMF/` contains the .NET 9 API and its Entity Framework Core models for PostgreSQL.
 
+![MailFlow homepage with Events, Companies, and Interactions shortcuts](docs/home.webp)
+
 ## Run locally
 
 1. Configure a PostgreSQL database with the existing `mf` schema. The EF Core mappings are in `BackEnd/ApiMF/Data/ApplicationDbContext.cs`. This repo does not include database migrations or a seed dump.
